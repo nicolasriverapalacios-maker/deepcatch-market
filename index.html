@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeepCatch Market</title>
+  <meta name="description" content="DeepCatch Market: pescado de profundidad directo de cooperativas, con origen verificado y entrega con cadena de frío.">
+  <meta name="theme-color" content="#080B12">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/logo-256.png">
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="dc-skip" href="#app">Saltar al contenido</a>
+
+  <header>
+    <nav class="dc-nav navbar navbar-expand-lg" aria-label="Navegación principal">
+      <div class="container-xxl dc-container">
+        <a class="dc-brand" href="#/" aria-label="DeepCatch Market, ir al inicio">
+          <img src="img/logo-256.png" width="48" height="48" alt="">
+          <span class="dc-wordmark"><b>DEEPCATCH</b><i>MARKET</i></span>
+        </a>
+        <button class="navbar-toggler dc-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#dcMenu" aria-controls="dcMenu" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="dcMenu">
+          <ul class="navbar-nav align-items-lg-center gap-lg-4">
+            <li class="nav-item"><a class="nav-link dc-link" data-route="inicio" href="#/">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link dc-link" data-route="catalogo" href="#/catalogo">Catálogo</a></li>
+            <li class="nav-item"><a class="nav-link dc-link" data-route="como-funciona" href="#/como-funciona">Cómo funciona</a></li>
+            <li class="nav-item d-lg-flex align-items-lg-center gap-lg-3" id="navUser"></li>
+            <li class="nav-item ms-lg-3">
+              <a class="btn dc-btn dc-btn-cart" data-route="carrito" href="#/carrito" aria-label="Mi carrito">
+                Mi carrito <span class="dc-count" id="cartCount" hidden>0</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="app" class="dc-main" tabindex="-1"></main>
+
+  <div class="dc-toasts" id="toasts" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="dc-footer">
+    <div class="container-xxl dc-container dc-foot">
+      <div class="dc-foot-brand">
+        <img src="img/logo-256.png" width="40" height="40" alt="">
+        <div>
+          <b>DeepCatch Market</b>
+          <span>Pescado de profundidad directo de cooperativas</span>
+        </div>
+      </div>
+      <ul class="dc-foot-links">
+        <li><a href="#/catalogo">Catálogo</a></li>
+        <li><a href="#/como-funciona">Cómo funciona</a></li>
+        <li><a href="#/trazabilidad">Trazabilidad</a></li>
+        <li><a href="#/pedidos">Mis pedidos</a></li>
+      </ul>
+      <p class="dc-mono dc-foot-legal">BIENESTAR ANIMAL · TRAZABILIDAD VERIFICADA · MÉXICO 2026 · © DeepCatch Market</p>
+    </div>
+  </footer>
+
+  <script src="vendor/bootstrap.bundle.min.js"></script>
+  <script src="vendor/supabase.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
