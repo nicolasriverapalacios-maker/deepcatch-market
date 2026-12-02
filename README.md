@@ -2,6 +2,8 @@
 
 Tienda en línea de mariscos de aguas profundas: catálogo, carrito, registro de usuarios y pedidos con inventario en tiempo real.
 
+> **Demo educativa:** no se hacen cobros reales y el formulario de tarjeta solo valida el formato; los datos de la tarjeta no se guardan.
+
 ## Funciones
 
 - Catálogo de productos cargado desde la base de datos.
